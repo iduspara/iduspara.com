@@ -11,8 +11,8 @@ export function Stats({ dict, years, products }: StatsProps) {
   const stats = [
     { value: `${years}+`, label: dict.stats.years },
     { value: String(products), label: dict.stats.products },
-    { value: "600+", label: dict.stats.stars },
     { value: "70%", label: dict.stats.frontend },
+    { value: "600+", label: dict.stats.stars },
   ];
 
   return (

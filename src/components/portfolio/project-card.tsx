@@ -45,13 +45,6 @@ export function ProjectCard({ project, headingLevel: Heading = "h3", priority }:
         <p className="mt-1 text-sm text-pretty text-muted-foreground sm:text-base">
           {project.tagline}
         </p>
-        <ul className="mt-3 flex flex-wrap gap-1.5 sm:mt-4">
-          {project.stack.slice(0, 4).map((item) => (
-            <li key={item}>
-              <Badge variant="outline">{item}</Badge>
-            </li>
-          ))}
-        </ul>
       </div>
     </article>
   );

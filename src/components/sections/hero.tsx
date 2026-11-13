@@ -15,7 +15,6 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <section aria-labelledby="hero-heading" className="pt-12 pb-16 sm:pt-20 sm:pb-20">
       <Container className="grid items-center gap-10 md:grid-cols-[1fr_auto] md:gap-16">
         <div>
-          <p className="text-sm font-medium text-brand">{dict.hero.eyebrow}</p>
           <h1
             id="hero-heading"
             className="mt-3 font-heading text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl"
